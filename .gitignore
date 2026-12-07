@@ -1,0 +1,39 @@
+# Локальные окружения и настройки
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+!.env.example
+
+# Кэш Python, тестов и линтеров
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Результаты сборки пакета
+/build/
+/dist/
+*.egg-info/
+*.whl
+
+# Настройки редакторов и временные файлы
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+
+# Каталог, созданный при запуске примера из README
+/books.json
